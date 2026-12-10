@@ -66,7 +66,7 @@
                 <p xml:lang="san-Latn" rendition="class:kannada maturity:83215"/>
                 <milestone type="pagelike" unit="zone" n="A"/>
                 <lg n="1" met="anuṣṭubh" xml:lang="san-Latn" rendition="class:kannada maturity:83215">
-                    <lb n="1"/><l enjamb="yes" n="a"><g ref="sym:spiral-left" type="symbol">*</g>namas tuṁga-śiraś-cuṁbi</l>
+                    <lb n="1"/><l enjamb="yes" n="a"><g ref="sym:spiral-left" type="symbol">*</g> namas tuṁga-śiraś-cuṁbi</l>
                     <l n="b">-candra-cāmara-cāravē</l>
                     <l enjamb="yes" n="c">trai<choice><orig>ḷ</orig><reg>l</reg></choice>ōkya-nagarāraṁbha</l>
                     <l n="d">-mūla-staṁbhāya <choice><orig>s</orig><reg>ś</reg></choice>aṁbhavē<g ref="sym:doubleBar" type="punctuation">.</g></l>
