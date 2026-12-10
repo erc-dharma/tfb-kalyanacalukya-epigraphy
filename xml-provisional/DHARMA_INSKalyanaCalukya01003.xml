@@ -64,10 +64,10 @@
          
 <div type="edition" xml:lang="kan-Latn" rendition="class:kannada maturity:83215">
     <lg n="1" met="anuṣṭubh" xml:lang="san-Latn" rendition="class:kannada maturity:83215">
-		<l n="a">namas tuṁga-śiraś-cumbi</l>
-		<l n="b">caṁdra-cāmaracāravē</l>
-		<l n="c">traiḷōkyana-gāraṁbha</l>
-		<l n="d">mūlastaṁbhaya sambhavē <g ref="sym:doubleBar" type="punctuation">.</g><g ref="sym:spiral-left" type="symbol">*</g></l>
+		<lb n="1"/><l n="a" enjamb="yes">namas tuṁga-śiraś-cumbi</l>
+		<l n="b">-caṁdra-cāmaracāravē</l>
+		<l n="c" enjamb="yes">traiḷōkyana-gāraṁbha</l>
+		<l n="d">-mūlastaṁbhaya sambhavē <g ref="sym:doubleBar" type="punctuation">.</g><g ref="sym:spiral-left" type="symbol">*</g></l>
 	</lg>
     <p>
         <lb n="2"/>
